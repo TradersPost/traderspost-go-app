@@ -1,0 +1,12 @@
+{
+    "name": "traderspost-go-app",
+    "description": "An empty Go program on TradersPost",
+    "server": {
+        "language": "go",
+        "folder": ".",
+        "install": ["go", "mod", "download"],
+        "start": ["go", "run", "."],
+        "test": ["go", "test", "./..."],
+        "nameIn": ["go.mod", ".gitignore", "README.md"]
+    }
+}
